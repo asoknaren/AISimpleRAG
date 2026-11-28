@@ -58,7 +58,9 @@ ollama pull llama3.1:8b
 uv run python main.py
 ```
 
-API default URL: `http://127.0.0.1:8000`
+API default URL: `http://localhost:8765`
+
+For a request-by-request walkthrough of listing, creating, fetching, searching, and generating answers, see the [Code Flow Guide](docs/code-flow.md).
 
 ## Environment Variables
 
